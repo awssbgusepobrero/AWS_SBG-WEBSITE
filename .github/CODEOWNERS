@@ -1,0 +1,17 @@
+# Code owners must approve changes to these paths (enable "Require review from
+# Code Owners" in the main branch rule).
+# TODO: replace @awssbgusepobrero with Neil's and John's GitHub usernames once added as collaborators.
+
+# Default: Software Engineering Lead
+*                          @awssbgusepobrero
+
+# Backend, security-sensitive config, and CI (Neil & John)
+/src/lib/server/           @awssbgusepobrero
+/src/app/api/              @awssbgusepobrero
+/supabase/                 @awssbgusepobrero
+/next.config.ts            @awssbgusepobrero
+/package.json              @awssbgusepobrero
+/package-lock.json         @awssbgusepobrero
+/.github/                  @awssbgusepobrero
+/src/lib/links.ts          @awssbgusepobrero
+/src/app/(legal)/          @awssbgusepobrero

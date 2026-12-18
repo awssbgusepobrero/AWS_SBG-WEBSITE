@@ -1,0 +1,12 @@
+[
+  {
+    "slug": "cloud-101-study-jam",
+    "title": "Cloud 101 Study Jam (Sample)",
+    "type": "study-jam",
+    "summary": "Sample entry. Replace with a real event. Intro to core AWS services for first-time builders.",
+    "startsAt": "2027-02-13T13:00:00+08:00",
+    "endsAt": "2027-02-13T17:00:00+08:00",
+    "venue": "USeP Obrero Campus (TBA)",
+    "published": true
+  }
+]

@@ -1,0 +1,5 @@
+Contact: mailto:awssbgusepobrero@gmail.com
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en, fil
+Canonical: https://awssbgaquila.cloud/.well-known/security.txt
+Policy: https://github.com/awssbgusepobrero/AWS_SBG-WEBSITE/blob/main/SECURITY.md

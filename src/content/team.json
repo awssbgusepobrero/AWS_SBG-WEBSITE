@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "neil-sean-matunhay",
+    "name": "Neil Sean Matunhay",
+    "role": "Software Engineering Lead",
+    "section": "Software Engineering",
+    "consentToPublish": true
+  },
+  {
+    "slug": "hyacinth-yuson",
+    "name": "Hyacinth Yuson",
+    "role": "Software Engineering Co-Lead",
+    "section": "Software Engineering",
+    "consentToPublish": true
+  },
+  {
+    "slug": "josh-ihalas",
+    "name": "Josh Ihalas",
+    "role": "Frontend Developer",
+    "section": "Software Engineering",
+    "consentToPublish": true
+  },
+  {
+    "slug": "john-ivan-burce",
+    "name": "John Ivan Burce",
+    "role": "Backend Developer",
+    "section": "Software Engineering",
+    "consentToPublish": true
+  }
+]
