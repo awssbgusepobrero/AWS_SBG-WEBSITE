@@ -15,7 +15,11 @@
 }
 
 body {
-  background: var(--background);
+  background-image: url(images/clouds.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed; /*position of image if mag scroll2*/
   color: var(--foreground);
   font-family: var(--font-sans), sans-serif;
 }
